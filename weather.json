@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-03T20:44:42.066Z",
+  "updatedAt": "2026-12-04T10:26:44.152Z",
   "regions": [
     {
       "name": "東京都荒川区南千住",
       "today": {
         "date": "2026-12-04",
         "condition": "快晴",
-        "tempMax": 14,
-        "tempMin": 9,
-        "humidity": 56,
+        "tempMax": 15,
+        "tempMin": 10,
+        "humidity": 58,
         "rainChance": 0,
-        "pressure": 1019,
-        "pressureChangeHpa": -2.7
+        "pressure": 1018,
+        "pressureChangeHpa": -2.5
       },
       "tomorrow": {
         "date": "2026-12-05",
         "condition": "晴れ時々くもり",
         "tempMax": 16,
-        "tempMin": 6,
-        "humidity": 65,
-        "rainChance": 1,
-        "pressure": 1019,
-        "pressureChangeHpa": -2.4
+        "tempMin": 7,
+        "humidity": 69,
+        "rainChance": 0,
+        "pressure": 1018,
+        "pressureChangeHpa": -2.6
       },
-      "tempDiffFromYesterday": -5
+      "tempDiffFromYesterday": -4
     },
     {
       "name": "千葉県浦安市舞浜",
@@ -32,20 +32,20 @@
         "condition": "快晴",
         "tempMax": 15,
         "tempMin": 10,
-        "humidity": 56,
+        "humidity": 57,
         "rainChance": 0,
-        "pressure": 1019,
-        "pressureChangeHpa": -3
+        "pressure": 1018,
+        "pressureChangeHpa": -2.5
       },
       "tomorrow": {
         "date": "2026-12-05",
         "condition": "晴れ時々くもり",
         "tempMax": 15,
         "tempMin": 8,
-        "humidity": 65,
-        "rainChance": 0,
-        "pressure": 1019,
-        "pressureChangeHpa": -2.1
+        "humidity": 69,
+        "rainChance": 1,
+        "pressure": 1018,
+        "pressureChangeHpa": -2.4
       },
       "tempDiffFromYesterday": -3
     },
@@ -54,24 +54,24 @@
       "today": {
         "date": "2026-12-04",
         "condition": "弱い霧雨",
-        "tempMax": 10,
+        "tempMax": 11,
         "tempMin": 5,
-        "humidity": 69,
+        "humidity": 70,
         "rainChance": 100,
-        "pressure": 1022,
-        "pressureChangeHpa": -4.2
+        "pressure": 1021,
+        "pressureChangeHpa": -4.8
       },
       "tomorrow": {
         "date": "2026-12-05",
-        "condition": "小雨",
-        "tempMax": 13,
-        "tempMin": 6,
-        "humidity": 82,
-        "rainChance": 100,
-        "pressure": 1020,
-        "pressureChangeHpa": -1.7
+        "condition": "くもり",
+        "tempMax": 14,
+        "tempMin": 7,
+        "humidity": 79,
+        "rainChance": 96,
+        "pressure": 1019,
+        "pressureChangeHpa": -1.8
       },
-      "tempDiffFromYesterday": -10
+      "tempDiffFromYesterday": -9
     }
   ],
   "source": "morning"
