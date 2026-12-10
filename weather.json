@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-09T05:06:17.202Z",
+  "updatedAt": "2026-12-10T09:02:32.252Z",
   "regions": [
     {
       "name": "東京都荒川区南千住",
       "today": {
-        "date": "2026-12-09",
-        "condition": "小雨",
-        "tempMax": 13,
-        "tempMin": 8,
-        "humidity": 91,
-        "rainChance": 100,
-        "pressure": 1017,
-        "pressureChangeHpa": -1.6
-      },
-      "tomorrow": {
         "date": "2026-12-10",
         "condition": "小雨",
         "tempMax": 9,
-        "tempMin": 6,
-        "humidity": 73,
-        "rainChance": 88,
-        "pressure": 1023,
-        "pressureChangeHpa": -2.5
+        "tempMin": 7,
+        "humidity": 89,
+        "rainChance": 100,
+        "pressure": 1021,
+        "pressureChangeHpa": -7.4
       },
-      "tempDiffFromYesterday": -8
+      "tomorrow": {
+        "date": "2026-12-11",
+        "condition": "雨",
+        "tempMax": 13,
+        "tempMin": 7,
+        "humidity": 84,
+        "rainChance": 98,
+        "pressure": 1019,
+        "pressureChangeHpa": -1.6
+      },
+      "tempDiffFromYesterday": -4
     },
     {
       "name": "千葉県浦安市舞浜",
       "today": {
-        "date": "2026-12-09",
-        "condition": "小雨",
-        "tempMax": 14,
-        "tempMin": 9,
-        "humidity": 89,
-        "rainChance": 100,
-        "pressure": 1017,
-        "pressureChangeHpa": -1.6
-      },
-      "tomorrow": {
         "date": "2026-12-10",
-        "condition": "霧雨",
+        "condition": "小雨",
         "tempMax": 9,
         "tempMin": 7,
-        "humidity": 74,
-        "rainChance": 98,
-        "pressure": 1023,
-        "pressureChangeHpa": -2.7
+        "humidity": 88,
+        "rainChance": 100,
+        "pressure": 1020,
+        "pressureChangeHpa": -7.5
       },
-      "tempDiffFromYesterday": -6
+      "tomorrow": {
+        "date": "2026-12-11",
+        "condition": "雨",
+        "tempMax": 13,
+        "tempMin": 8,
+        "humidity": 83,
+        "rainChance": 100,
+        "pressure": 1019,
+        "pressureChangeHpa": -1.4
+      },
+      "tempDiffFromYesterday": -5
     },
     {
       "name": "新潟県加茂市",
       "today": {
-        "date": "2026-12-09",
-        "condition": "小雨",
-        "tempMax": 9,
+        "date": "2026-12-10",
+        "condition": "雨",
+        "tempMax": 11,
         "tempMin": 6,
-        "humidity": 94,
+        "humidity": 78,
         "rainChance": 100,
-        "pressure": 1019,
-        "pressureChangeHpa": -1
+        "pressure": 1021,
+        "pressureChangeHpa": -8.1
       },
       "tomorrow": {
-        "date": "2026-12-10",
-        "condition": "弱い霧雨",
-        "tempMax": 8,
-        "tempMin": 5,
-        "humidity": 78,
-        "rainChance": 58,
-        "pressure": 1023,
-        "pressureChangeHpa": -3.2
+        "date": "2026-12-11",
+        "condition": "霧雨",
+        "tempMax": 12,
+        "tempMin": 8,
+        "humidity": 91,
+        "rainChance": 98,
+        "pressure": 1020,
+        "pressureChangeHpa": -1.4
       },
-      "tempDiffFromYesterday": -5
+      "tempDiffFromYesterday": 2
     }
   ],
   "source": "morning"
