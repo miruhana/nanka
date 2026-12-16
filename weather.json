@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-15T15:07:49.168Z",
+  "updatedAt": "2026-12-16T09:20:56.453Z",
   "regions": [
     {
       "name": "東京都荒川区南千住",
       "today": {
         "date": "2026-12-16",
-        "condition": "晴れ時々くもり",
+        "condition": "くもり",
         "tempMax": 9,
-        "tempMin": 4,
-        "humidity": 61,
-        "rainChance": 22,
-        "pressure": 1028,
-        "pressureChangeHpa": -2.7
+        "tempMin": 5,
+        "humidity": 65,
+        "rainChance": 4,
+        "pressure": 1027,
+        "pressureChangeHpa": -2.6
       },
       "tomorrow": {
         "date": "2026-12-17",
         "condition": "雨",
         "tempMax": 7,
-        "tempMin": 4,
+        "tempMin": 5,
         "humidity": 86,
         "rainChance": 100,
-        "pressure": 1020,
-        "pressureChangeHpa": -13.7
+        "pressure": 1018,
+        "pressureChangeHpa": -14.1
       },
       "tempDiffFromYesterday": 0
     },
@@ -30,48 +30,48 @@
       "today": {
         "date": "2026-12-16",
         "condition": "晴れ時々くもり",
-        "tempMax": 10,
-        "tempMin": 5,
-        "humidity": 60,
-        "rainChance": 31,
+        "tempMax": 9,
+        "tempMin": 6,
+        "humidity": 65,
+        "rainChance": 4,
         "pressure": 1027,
         "pressureChangeHpa": -2.6
       },
       "tomorrow": {
         "date": "2026-12-17",
         "condition": "雨",
-        "tempMax": 8,
-        "tempMin": 4,
-        "humidity": 85,
+        "tempMax": 9,
+        "tempMin": 5,
+        "humidity": 84,
         "rainChance": 100,
-        "pressure": 1020,
-        "pressureChangeHpa": -13.5
+        "pressure": 1018,
+        "pressureChangeHpa": -14
       },
-      "tempDiffFromYesterday": 1
+      "tempDiffFromYesterday": 0
     },
     {
       "name": "新潟県加茂市",
       "today": {
         "date": "2026-12-16",
-        "condition": "晴れ時々くもり",
-        "tempMax": 8,
-        "tempMin": 1,
-        "humidity": 68,
+        "condition": "晴れ",
+        "tempMax": 9,
+        "tempMin": 2,
+        "humidity": 65,
         "rainChance": 0,
-        "pressure": 1028,
-        "pressureChangeHpa": -4
+        "pressure": 1027,
+        "pressureChangeHpa": -5.6
       },
       "tomorrow": {
         "date": "2026-12-17",
-        "condition": "小雨",
+        "condition": "雨",
         "tempMax": 13,
-        "tempMin": 3,
-        "humidity": 85,
-        "rainChance": 98,
-        "pressure": 1018,
+        "tempMin": 5,
+        "humidity": 86,
+        "rainChance": 100,
+        "pressure": 1016,
         "pressureChangeHpa": -13.8
       },
-      "tempDiffFromYesterday": 1
+      "tempDiffFromYesterday": 2
     }
   ],
   "source": "morning"
