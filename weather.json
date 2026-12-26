@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-25T00:50:44.896Z",
+  "updatedAt": "2026-12-26T00:38:00.533Z",
   "regions": [
     {
       "name": "東京都荒川区南千住",
       "today": {
-        "date": "2026-12-25",
-        "condition": "雨",
-        "tempMax": 8,
-        "tempMin": 5,
-        "humidity": 89,
-        "rainChance": 100,
-        "pressure": 1011,
-        "pressureChangeHpa": -23.9
-      },
-      "tomorrow": {
         "date": "2026-12-26",
         "condition": "くもり",
         "tempMax": 8,
         "tempMin": 2,
-        "humidity": 54,
-        "rainChance": 81,
+        "humidity": 53,
+        "rainChance": 84,
         "pressure": 1007,
-        "pressureChangeHpa": 15.3
+        "pressureChangeHpa": -1.4
       },
-      "tempDiffFromYesterday": -8
+      "tomorrow": {
+        "date": "2026-12-27",
+        "condition": "晴れ",
+        "tempMax": 7,
+        "tempMin": 0,
+        "humidity": 54,
+        "rainChance": 6,
+        "pressure": 1016,
+        "pressureChangeHpa": -2.3
+      },
+      "tempDiffFromYesterday": 0
     },
     {
       "name": "千葉県浦安市舞浜",
       "today": {
-        "date": "2026-12-25",
-        "condition": "雨",
-        "tempMax": 9,
-        "tempMin": 6,
-        "humidity": 86,
-        "rainChance": 100,
-        "pressure": 1011,
-        "pressureChangeHpa": -23.8
-      },
-      "tomorrow": {
         "date": "2026-12-26",
         "condition": "くもり",
         "tempMax": 9,
         "tempMin": 3,
-        "humidity": 54,
-        "rainChance": 76,
+        "humidity": 52,
+        "rainChance": 88,
         "pressure": 1007,
-        "pressureChangeHpa": -0.7
+        "pressureChangeHpa": -1.4
       },
-      "tempDiffFromYesterday": -7
+      "tomorrow": {
+        "date": "2026-12-27",
+        "condition": "晴れ",
+        "tempMax": 7,
+        "tempMin": 1,
+        "humidity": 54,
+        "rainChance": 2,
+        "pressure": 1016,
+        "pressureChangeHpa": -2.2
+      },
+      "tempDiffFromYesterday": 0
     },
     {
       "name": "新潟県加茂市",
       "today": {
-        "date": "2026-12-25",
-        "condition": "雨",
-        "tempMax": 9,
-        "tempMin": 3,
-        "humidity": 90,
+        "date": "2026-12-26",
+        "condition": "強い霧雨",
+        "tempMax": 8,
+        "tempMin": -3,
+        "humidity": 72,
         "rainChance": 100,
         "pressure": 1011,
-        "pressureChangeHpa": -25.5
+        "pressureChangeHpa": 16.1
       },
       "tomorrow": {
-        "date": "2026-12-26",
-        "condition": "霧雨",
-        "tempMax": 7,
-        "tempMin": -3,
+        "date": "2026-12-27",
+        "condition": "雪",
+        "tempMax": 4,
+        "tempMin": -4,
         "humidity": 76,
-        "rainChance": 100,
-        "pressure": 1011,
-        "pressureChangeHpa": 15.4
+        "rainChance": 76,
+        "pressure": 1016,
+        "pressureChangeHpa": -1.7
       },
-      "tempDiffFromYesterday": -3
+      "tempDiffFromYesterday": -1
     }
   ],
   "source": "morning"
